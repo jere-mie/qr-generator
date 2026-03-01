@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <rect width="32" height="32" rx="5" fill="#0A0A0A"/>
+  <!-- Top-left finder -->
+  <rect x="3" y="3" width="11" height="11" rx="1.5" fill="#FF4500"/>
+  <rect x="5" y="5" width="7" height="7" rx="0.5" fill="#0A0A0A"/>
+  <rect x="7" y="7" width="3" height="3" rx="0.3" fill="#FF4500"/>
+  <!-- Top-right finder -->
+  <rect x="18" y="3" width="11" height="11" rx="1.5" fill="#FF4500"/>
+  <rect x="20" y="5" width="7" height="7" rx="0.5" fill="#0A0A0A"/>
+  <rect x="22" y="7" width="3" height="3" rx="0.3" fill="#FF4500"/>
+  <!-- Bottom-left finder -->
+  <rect x="3" y="18" width="11" height="11" rx="1.5" fill="#FF4500"/>
+  <rect x="5" y="20" width="7" height="7" rx="0.5" fill="#0A0A0A"/>
+  <rect x="7" y="22" width="3" height="3" rx="0.3" fill="#FF4500"/>
+  <!-- Data modules -->
+  <rect x="18" y="18" width="2.5" height="2.5" rx="0.4" fill="#FF4500"/>
+  <rect x="21.5" y="18" width="2.5" height="2.5" rx="0.4" fill="#FF4500"/>
+  <rect x="25" y="18" width="2.5" height="2.5" rx="0.4" fill="#FF4500"/>
+  <rect x="18" y="21.5" width="2.5" height="2.5" rx="0.4" fill="#FF4500"/>
+  <rect x="25" y="21.5" width="2.5" height="2.5" rx="0.4" fill="#FF4500"/>
+  <rect x="18" y="25" width="2.5" height="2.5" rx="0.4" fill="#FF4500"/>
+  <rect x="21.5" y="25" width="2.5" height="2.5" rx="0.4" fill="#FF4500"/>
+  <rect x="25" y="25" width="2.5" height="2.5" rx="0.4" fill="#FF4500"/>
+</svg>
